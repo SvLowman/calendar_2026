@@ -4,12 +4,12 @@ const parcours01 = {
     accordion: {
       1: {
         "button-p": "Wo steht der?",
-        "panel-info": "JERUSALEM hat eine Million Einwohner und ist sowohl für Juden und Muslime als auch für Christen eine heilige Stadt. Jerusalem ist die Hauptstadt Isaraels, allerdings wollen die Palästinenser Ostjerusalem als Hauptsadt ihres eigenen Staates.",
+        "panel-info": "JERUSALEM hat eine Million Einwohner und ist sowohl für Juden und Muslime als auch für Christen eine heilige Stadt. Jerusalem ist die Hauptstadt Israels, allerdings wollen auch die Palästinenser Ostjerusalem als Hauptsadt ihres eigenen Staates.",
         "panel-image": "./assets/12 - 0101.JPG",
       },
       2: {
         "button-p": "Und vor allem: Warum?",
-        "panel-info": "Der Felsendom wurde vor 1300 Jahren erbaut - und zwar wirklich um einen Kalksteinfelsen. Dieser Felsen gilt in mehreren Religionen als heilig - Muslime glauben, dass der Prophet Mohammed von dort aus seine Himmelsreise angetreten ist.",
+        "panel-info": "Der Felsendom wurde vor 1.300 Jahren erbaut - und zwar wirklich um einen Kalksteinfelsen herum. Dieser Felsen gilt in mehreren Religionen als heilig - Muslime glauben, dass der Prophet Mohammed von dort aus seine Himmelsreise angetreten ist.",
       },
     },
   };
